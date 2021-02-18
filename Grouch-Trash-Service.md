@@ -13,3 +13,9 @@ The day for my trash pickup changes based on holidays. I wanted a way to easily 
 
 ![Infrastructure Diagram](test.drawio.svg)
 
+## Google Assistant in Action
+
+![Grouch Trash Service Google Assistant Action](assistant.PNG)
+![Grouch Trash Service Google Assistant Action Gif](assistant.gif)
+
+[Video](https://youtu.be/t3d-zKsBr9Y) v'b'
