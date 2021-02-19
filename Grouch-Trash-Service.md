@@ -19,3 +19,6 @@ The day for my trash pickup changes based on holidays. I wanted a way to easily 
 [![Grouch Trash Service Google Assistant Action Gif](assistant.gif)](https://youtu.be/t3d-zKsBr9Y)
 
 [<img src="https://youtube.com/favicon.ico" width="25"> Video](https://youtu.be/t3d-zKsBr9Y)
+
+## Swagger UI
+The documentation for the API can be found on [the Swagger UI Page.](http://grouch-message-service-swagger-ui.s3-website-us-east-1.amazonaws.com/)
